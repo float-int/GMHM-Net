@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+outputs/
+logs/
+tensorboard/
+data/
+datasets/
+tempfile_*/
+output_path.txt
